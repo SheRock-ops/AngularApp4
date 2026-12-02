@@ -1,0 +1,22 @@
+❯ Building...
+✔ Building...
+Initial chunk files   | Names                |  Raw size | Estimated transfer size
+chunk-TCVZNTS3.js     | -                    | 200.62 kB |                58.59 kB
+main-F7LZZU77.js      | main                 |  65.89 kB |                16.48 kB
+polyfills-5CFQRCPP.js | polyfills            |  34.59 kB |                11.33 kB
+styles-BKKL37U5.css   | styles               |   6.98 kB |                 1.16 kB
+
+                      | Initial total        | 308.07 kB |                87.56 kB
+
+Lazy chunk files      | Names                |  Raw size | Estimated transfer size
+chunk-OSZEDXAB.js     | -                    | 150.17 kB |                27.47 kB
+chunk-6LSGCRKD.js     | -                    | 134.91 kB |                28.10 kB
+chunk-GOCIKSDT.js     | event-form-component | 108.18 kB |                21.00 kB
+chunk-JFIOLHQS.js     | dashboard-component  |  40.45 kB |                 9.58 kB
+chunk-AG22HKMX.js     | rsvp-form-component  |  10.47 kB |                 2.84 kB
+chunk-SGYCFQGT.js     | -                    |   0 bytes |                 0 bytes
+
+Application bundle generation complete. [1.238 seconds]
+
+Output location: /Users/sherock/Documents/AngularApp4/dist/angular-app4
+

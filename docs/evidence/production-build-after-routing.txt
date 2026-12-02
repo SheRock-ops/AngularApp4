@@ -1,0 +1,17 @@
+❯ Building...
+✔ Building...
+Initial chunk files   | Names               |  Raw size | Estimated transfer size
+chunk-MXMHWLAP.js     | -                   | 194.06 kB |                56.64 kB
+main-YQIZLDQF.js      | main                |  65.89 kB |                16.45 kB
+polyfills-5CFQRCPP.js | polyfills           |  34.59 kB |                11.33 kB
+styles-BKKL37U5.css   | styles              |   6.98 kB |                 1.16 kB
+
+                      | Initial total       | 301.52 kB |                85.58 kB
+
+Lazy chunk files      | Names               |  Raw size | Estimated transfer size
+chunk-X7U762LM.js     | dashboard-component | 440.38 kB |                79.36 kB
+
+Application bundle generation complete. [1.511 seconds]
+
+Output location: /Users/sherock/Documents/AngularApp4/dist/angular-app4
+

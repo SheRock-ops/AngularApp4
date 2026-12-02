@@ -1,11 +1,15 @@
-
 import { Component } from '@angular/core';
-import { DashboardComponent } from './components/dashboard/dashboard.component';
+import { RouterOutlet } from '@angular/router';
+
+/* ========================================
+   EVENTOPIA - ROOT COMPONENT
+   Supports lazy-loaded application routes.
+======================================== */
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [DashboardComponent],
+  imports: [RouterOutlet],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
@@ -15,4 +19,3 @@ export class AppComponent {
   title = 'Eventopia';
 
 }
-

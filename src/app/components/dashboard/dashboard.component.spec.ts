@@ -496,22 +496,51 @@ describe('DashboardComponent', () => {
 
   });
 
-  /* ========================================
+    /* ========================================
      DATE PARSING
   ======================================== */
 
   it('should correctly convert a date string into a local date', () => {
 
-    const [year, month, day] = '2026-12-25'
-      .split('-')
-      .map(Number);
+    const result = component.parseDate('2026-12-25');
 
-    const result = new Date(year, month - 1, day);
-
+    expect(result instanceof Date).toBeTrue();
     expect(result.getFullYear()).toBe(2026);
     expect(result.getMonth()).toBe(11);
     expect(result.getDate()).toBe(25);
     expect(result.getHours()).toBe(0);
+    expect(result.getMinutes()).toBe(0);
+    expect(result.getSeconds()).toBe(0);
+
+  });
+
+  /* ========================================
+     EVENT DATE BOUNDARY TEST
+  ======================================== */
+
+  it('should count an event ending today as upcoming', () => {
+
+    const today = new Date();
+
+    const year = today.getFullYear();
+    const month = String(today.getMonth() + 1).padStart(2, '0');
+    const day = String(today.getDate()).padStart(2, '0');
+
+    const todayDate = `${year}-${month}-${day}`;
+
+    const todayEvent: Event = {
+      ...mockEvent,
+      startDate: todayDate,
+      endDate: todayDate
+    };
+
+    component.events = [todayEvent];
+
+    component.updateStatistics();
+
+    expect(component.totalEvents).toBe(1);
+    expect(component.upcomingEvents).toBe(1);
+    expect(component.completedEvents).toBe(0);
 
   });
 

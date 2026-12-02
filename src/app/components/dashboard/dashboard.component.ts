@@ -14,10 +14,8 @@ import { EventFormComponent } from '../event-form/event-form.component';
 import { EventCardComponent } from '../event-card/event-card.component';
 
 // Import the template-driven RSVP form component and RSVP interface.
-import {
-  RsvpFormComponent,
-  Rsvp
-} from '../rsvp-form/rsvp-form.component';
+import { RsvpFormComponent } from '../rsvp-form/rsvp-form.component';
+import type { Rsvp } from '../rsvp-form/rsvp-form.component';
 
 // Import the Event model.
 import { Event } from '../../models/event';
